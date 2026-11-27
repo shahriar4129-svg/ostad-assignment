@@ -2,7 +2,7 @@
 
 Eight small JavaScript functions written for the module 8 assignment. Running the single file prints one labelled result for each problem.
 
-Repository: https://github.com/shahriar4129-svg/javascript-assignment-module-8
+Repository: https://github.com/shahriar4129-svg/ostad-assignment
 
 ## What it does
 
@@ -43,7 +43,7 @@ Expected output:
 ## Project structure
 
 ```text
-javascript-assignment-module-8/
+ostad-assignment/
 ├── index.js
 └── README.md
 ```
